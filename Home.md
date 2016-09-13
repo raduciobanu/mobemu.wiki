@@ -6,3 +6,4 @@ This Wiki has the following pages:
 * [Implementing a mobility trace parser](https://github.com/raduciobanu/mobemu/wiki/Implementing-a-mobility-trace-parser)
 * [Implementing a routing or dissemination algorithm](https://github.com/raduciobanu/mobemu/wiki/Implementing-a-routing-or-dissemination-algorithm)
 * [Running a simulation](https://github.com/raduciobanu/mobemu/wiki/Running-a-simulation)
+* [Scientific papers using MobEmu](https://github.com/raduciobanu/mobemu/wiki/Scientific-papers-using-MobEmu)
