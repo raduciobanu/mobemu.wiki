@@ -1,3 +1,6 @@
+* [Functionality](#Functionality)
+* [Components](#Components)
+
 Welcome to the mobemu wiki!
 
 # Functionality
@@ -41,3 +44,49 @@ Since opportunistic network nodes are generally mobile devices that have limited
 Because opportunistic contacts have limited durations, only a certain amount of data can be exchanged at each contact, so each node should have network information. This is implemented through a _Network_ object that contains the transfer speed of a node, measured in messages per time unit (assuming all messages have the same size). Consequently, depending on the duration of a contact, nodes will only be able to exchange a certain number of messages (we assume that communication is bidirectional, a node's transfer speed specifying the speed it is receiving data with).
 
 Finally, each node has the context information previously described, represented by a _Context_ object, as well as altruism information in the shape of an _Altruism_ object. Nodes in opportunistic networks may not always act altruistically, for various causes: low level of battery or other resources (CPU, memory, etc.), lack of interest in helping other nodes (such as non-community nodes), etc. An _Altruism_ object in MobEmu contains the node's local and global altruism levels, since they can be different based on social or interest communities. Perceived altruism values for the other nodes in the network are also stored in the _Altruism_ object (used by selfishness detection and incentive algorithms), as well as a boolean that specifies whether the current node is considered selfish by others or not. When a node is considered selfish, it will not be helped by other devices in the network anymore, so it needs to become more altruistic if it wishes to have its messages delivered.
+
+# Implementing a mobility trace parser
+
+In order to implement a new mobility trace parser in MobEmu, the first step is to implement the _Parser_ interface:
+
+```java
+public interface Parser {
+
+    /**
+     * Number of milliseconds in a second.
+     */
+    static final long MILLIS_PER_SECOND = 1000L;
+    /**
+     * Number of milliseconds in a minute.
+     */
+    static final long MILLIS_PER_MINUTE = 60 * MILLIS_PER_SECOND;
+
+    /**
+     * Gets the contact data contained in a mobility trace.
+     *
+     * @return a {@link Trace} object containing the parsed trace
+     */
+    Trace getTraceData();
+
+    /**
+     * Gets the context data contained in a mobility trace.
+     *
+     * @return a map of {@link Context} objects for each node
+     */
+    Map<Integer, Context> getContextData();
+
+    /**
+     * Gets the social network contained in a mobility trace.
+     *
+     * @return a boolean matrix representing the social network
+     */
+    boolean[][] getSocialNetwork();
+
+    /**
+     * Gets the number of nodes participating in this trace.
+     *
+     * @return the number of nodes in this trace
+     */
+    int getNodesNumber();
+}
+```
