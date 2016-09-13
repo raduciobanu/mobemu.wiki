@@ -247,3 +247,15 @@ public int getNodesNumber() {
     return nodesCount;
 }
 ```
+
+MobEmu currently offers support for the following mobility traces or models:
+
+* [GeoLife](https://www.microsoft.com/en-us/download/details.aspx?id=52367)
+* [HCMM](http://www.sciencedirect.com/science/article/pii/S0140366410000514)
+* [Haggle](http://crawdad.org/cambridge/haggle/20090529/)
+* [NCCU](http://www.cs.nccu.edu.tw/~d10003/)
+* [NUS](http://crawdad.org/nus/contact/20060801/)
+* [Sigcomm](http://crawdad.org/thlab/sigcomm2009/20120715/)
+* [SocialBlueConn](http://crawdad.org/unical/socialblueconn/20150208/)
+* [St. Andrews](http://crawdad.org/st_andrews/sassy/20110603/)
+* [UPB](http://crawdad.org/upb/mobility2011/20120618/)
