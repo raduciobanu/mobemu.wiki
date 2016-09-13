@@ -8,4 +8,5 @@ Regarding the execution of a routing or dissemination algorithm, the user is abl
 
 # Components
 
-dsa
+There are two main components of MobEmu: the _Trace_ (along with the _Parser_, _Context_, and _Contact_ components) and the _Node_ (containing information regarding _Altruism_, _Battery_, _Messages_, _Network_, etc.), as shown in the figure.
+
