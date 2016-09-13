@@ -10,6 +10,8 @@ Regarding the execution of a routing or dissemination algorithm, the user is abl
 
 There are two main components of MobEmu: the _Trace_ (along with the _Parser_, _Context_, and _Contact_ components) and the _Node_ (containing information regarding _Altruism_, _Battery_, _Messages_, _Network_, etc.), as shown in the figure.
 
+[[images/MobEmu.png]]
+
 ## Trace
 
 The first step in running a mobility algorithm is deciding what type of network it will be run in. Using mobility traces is a cheaper alternative to deploying and testing an algorithm in a real-life network. MobEmu's _Trace_ component thus contains a list of _Contacts_, as well as information regarding the trace's name. Since all kinds of mobility traces have been collected at faculties or companies all across the Globe, a trace's sample time may differ, as well as its starting point (for example, some traces start with timestamp 0, while others use the Linux-style epoch). In order to account for such differences, a _Trace_ object also contains information about the trace's start point, end point, and sample time.
