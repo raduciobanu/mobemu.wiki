@@ -1,1 +1,33 @@
-s
+We have employed MobEmu for a series of scientific papers on the topic of mobile and opportunistic network, some of which can be seen below.
+
+## Conference and workshop papers
+
+* Radu-Ioan Ciobanu, Radu-Corneliu Marin, Ciprian Dobre, Valentin Cristea, Constandinos X. Mavromoustakis, George Mastorakis, "Opportunistic Dissemination using Context-Based Data Aggregation over Interest Spaces", in _IEEE International Conference on Communications (ICC 2015)_, London, UK, 8-12 June 2014.
+* Cristian Pop, Radu-Ioan Ciobanu, Radu-Corneliu Marin, Ciprian Dobre, Constandinos X. Mavromoustakis, George Mastorakis, Joel J.P.C. Rodrigues, "Data Dissemination in Vehicular Ad Hoc Networks using Context Spaces", in _2015 IEEE Global Communications Conference (GC'15 Workshops)", San Diego, CA, USA, 6-10 December 2015.
+* Radu-Ioan Ciobanu, Radu-Corneliu Marin, Ciprian Dobre, Valentin Cristea, Constandinos X. Mavromoustakis, "ONSIDE: Socially-aware and Interest-based Dissemination in Opportunistic Networks", in _IEEE Network Operations and Management Symposium (NOMS 2014)_, 5-9 May 2014.
+* Daniel Reina, Radu Ioan Ciobanu, Sergio Toral, Ciprian Dobre, Federico Barrero, "Analysis of Probabilistic Forwarding in Opportunistic Networks Using the Percolation Theory", in _Proceedings of Sixth International Conference on Developments in e-Systems Engineering (DeSE2013)_, Abu Dhabi, UAE, December 2013.
+* Radu Ioan Ciobanu, Ciprian Dobre, Valentin Cristea, "SPRINT: Social Prediction-Based Opportunistic Routing", in _IEEE 14th International Symposium and Workshops on a World of Wireless, Mobile and Multimedia Networks (WoWMoM 2013)_, Madrid, Spain, June 2013, pp. 1-7.
+* Radu Ioan Ciobanu, Ciprian Dobre, Mihai Dascalu, St. Trausan-Matu, Valentin Cristea, "Collaborative Selfish Node Detection with an Incentive Mechanism for Opportunistic Networks", in _5th IFIP/IEEE International Workshop on Management of the Future Internet (ManFI 2013)_, Ghent, Belgium, May 2013, pp. 1161-1166.
+* Radu Ioan Ciobanu, Ciprian Dobre, Valentin Cristea, "Reducing Congestion for Routing Algorithms in Opportunistic Networks with Socially-Aware Node Behavior Prediction", in _Proceedings of 27th International Conference on Advanced Information Networking and Applications (AINA-2013)_, Barcelona, Spain, 25-28 March 2013, pp. 554-561.
+* Radu Ioan Ciobanu, Ciprian Dobre, "Predicting encounters in opportunistic networks", in _Proceedings of the 1st ACM workshop on High performance mobile opportunistic systems (HP-MOSys '12)_, Paphos, Cyprus, October 2012, pp. 9-14, ACM, New York, NY, USA.
+* Radu Ioan Ciobanu, Ciprian Dobre, Valentin Cristea, "Social aspects to support opportunistic networks in an academic environment", in _Proceedings of the 11th international conference on Ad-hoc, Mobile, and Wireless Networks (ADHOC-NOW '12)_, Belgrade, Serbia, July 2012, pp. 69-82, Springer-Verlag, Berlin, Heidelberg.
+* Radu Ioan Ciobanu, Ciprian Dobre, Valentin Cristea, Dhiya Al-Jumeily, "Social Aspects for Opportunistic Communication", in _Proceedings of 11th International Symposium on Parallel and Distributed Computing (ISPDC 2012)_, Munich, Germany, 25-29 June 2012, pp. 251-258.
+
+## Journal articles
+
+* Radu-Ioan Ciobanu, Radu-Corneliu Marin, Ciprian Dobre, Valentin Cristea, "Interest awareness in data dissemination for opportunistic networks", in _Ad Hoc Networks_ (ISSN 1570-8705), Special Issue on New Research Challenges in Mobile, Opportunistic and Delay-Tolerant Networks, vol. 25, part B, 2015 (DOI: 10.1016/j.adhoc.2014.07.004).
+* Radu Ioan Ciobanu, Ciprian Dobre, Valentin Cristea, Florin Pop, Fatos Xhafa, "SPRINT-SELF: Social-Based Routing and Selfish Node Detection in Opportunistic Networks", in _Mobile Information Systems (MIS)_ (ISSN: 1574-017x), Special Issue on Emerging Trends in Networking and Ubiquitous Technologies, 2013.
+* Radu-Ioan Ciobanu, Ciprian Dobre, Mihai Dascalu, St. Trausan-Matu, Valentin Cristea, "SENSE: A Collaborative Selfish Node Detection and Incentive Mechanism for Opportunistic Networks", in _Journal of Network and Computer Applications_ (ISSN: 1084-8045), 2013.
+* Radu Ioan Ciobanu, Daniel Gutierrez Reina, Ciprian Dobre, Sergio L. Toral, Princy Johnson, "JDER: A history-based forwarding scheme for Delay Tolerant Networks using Jaccard Distance and Encountered Ration", in _Journal of Network and Computer Applications_ (ISSN: 1084-8045), 2013 (DOI: 10.1016/j.jnca.2013.09.012).
+* Radu-Ioan Ciobanu, Radu-Corneliu Marin, Ciprian Dobre, "Interaction Predictability of Opportunistic Networks in Academic Environments", in _Transactions on Emerging Telecommunications Technologies_ (ISSN: 2161-3915), 2013 (DOI: 10.1002/ett.2692).
+* Florin Pop, Radu-Ioan Ciobanu, Ciprian Dobre, "Adaptive Method to Support Social-based Mobile Networks Using a PageRank Approach", in _Concurrency and Computation: Practice and Experience_ (ISSN: 1532-0634), 2013 (DOI: 10.1002/cpe.3013).
+* Radu-Ioan Ciobanu, Ciprian Dobre, "Social-awareness in opportunistic networking", in _International Journal of Intelligent Systems Technologies & Applications (IJISTA)_ (ISSN: 17408865), Special Issue on Green Communication and Computing, vol. 12, no. 1, 2013.
+
+## Book chapters
+
+* Radu-Ioan Ciobanu, Radu-Corneliu Marin, Ciprian Dobre, Valentin Cristea, "ONSIDE-SELF: A Selfish Node Detection and Incentive Mechanism for Opportunistic Dissemination", in _Internet of Things (IoT) in 5G Mobile Technologies (IoT5G 2015)_, 2015.
+* Radu-Ioan Ciobanu, Ciprian Dobre, "Employing Opportunistic Networks in Dementia Patient Monitoring", in _Advanced Technological Solutions for e-Health and Dementia Patient Monitoring_, 2014.
+* Radu-Corneliu Marin, Radu-Ioan Ciobanu, Radu Pasea, Vlad Barosan, Mihail Costea, Ciprian Dobre, "Context-awareness in Opportunistic Mobile Cloud Computing", in _Resource Management of Mobile Cloud Computing Networks and Environments. Advances in Systems Analysis, Software Engineering, and High Performance Computing Book Series_, 2014.
+* Radu-Ioan Ciobanu, Valentin Cristea, Ciprian Dobre, Florin Pop, "Big Data Platforms for the Internet of Things", in _Big Data and Internet of Things: A Roadmap for Smart Environments. Studies in Computational Intelligence_, 2014.
+* Radu-Ioan Ciobanu, Ciprian Dobre, Fatos Xhafa, "Data Modelling for Socially-Based Routing in Opportunistic Networks", in _Modelling and Processing for Next Generation Big Data Technologies and Applications. Modeling and Optimization in Science and Technologies_, 2014.
+* Radu-Corneliu Marin, Radu-Ioan Ciobanu, Ciprian Dobre, Fatos Xhafa, "Techniques and Applications to Analyze Mobility Data", in _Inter-cooperative Collective Intelligence: Techniques and Applications. Studies in Computational Intelligence_, vol. 495, Ed. Springer, pp. 203-237, 2013.
