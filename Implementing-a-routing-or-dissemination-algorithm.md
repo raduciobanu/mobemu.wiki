@@ -10,7 +10,9 @@ A user may also wish to change the way messages are generated. Currently, this i
 
 MobEmu currently has implementations for the following opportunistic routing and dissemination solutions:
 
+* [Adaptive Routing](https://www.researchgate.net/publication/317094632_A_Dynamic_Data_Routing_Solution_for_Opportunistic_Networks)
 * [BUBBLE Rap](http://dl.acm.org/citation.cfm?id=1374652&preflayout=tabs)
+* Drop Computing
 * [Epidemic](http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.34.6151)
 * [IRONMAN](http://www.citeulike.org/user/neilwells/article/13375029)
 * [Interest Spaces](http://www.sciencedirect.com/science/article/pii/S1383762116300625)
@@ -18,9 +20,12 @@ MobEmu currently has implementations for the following opportunistic routing and
 * [ML-SOR](http://dl.acm.org/citation.cfm?id=2507923)
 * [Interest-Aware Dissemination](http://www.bibsonomy.org/bibtex/837e4c19d161be4cd8d669e8740556ff)
 * [ONSIDE](http://dl.acm.org/citation.cfm?id=2952933&preflayout=tabs)
+* [SAROS](http://www.sciencedirect.com/science/article/pii/S1574119216302395)
 * [SENSE](http://www.sciencedirect.com/science/article/pii/S1084804514000101)
-* [SPRINT](http://ieeexplore.ieee.org/document/6583442/?reload=true&arnumber=6583442)
 * [Social Trust](http://citeseerx.ist.psu.edu/viewdoc/citations;jsessionid=BDDA8FF7AAF162AB2AD77F209A4DE9E0?doi=10.1.1.725.9877)
+* [Spray and Focus](http://ieeexplore.ieee.org/document/4144798/)
+* [Spray and Wait](http://chants.cs.ucsb.edu/2005/papers/paper-SpyPso.pdf)
+* [SPRINT](http://ieeexplore.ieee.org/document/6583442/?reload=true&arnumber=6583442)
 
 # Example
 
