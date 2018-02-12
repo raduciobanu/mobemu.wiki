@@ -1,4 +1,4 @@
-MobEmu is an opportunistic network simulator which can run a user-created routing or dissemination algorithm on a desired mobility trace or synthetic model.
+MobEmu is an opportunistic network simulator which can run a user-created routing or dissemination algorithm on a desired mobility trace or synthetic model. Full information about the simulator can be found on this Wiki or in [this book chapter](https://link.springer.com/chapter/10.1007/978-3-319-73767-6_6).
 
 This Wiki has the following pages:
 
